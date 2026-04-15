@@ -1,0 +1,17 @@
+{
+  "id": "c1__the-brothers-karamazov__chapter-V",
+  "bookId": "c1__the-brothers-karamazov",
+  "level": "c1",
+  "slug": "the-brothers-karamazov",
+  "title": "The Brothers Karamazov",
+  "author": "Fyodor Dostoyevsky",
+  "chapterTitle": "Chapter V",
+  "chapterFile": "chapter-V.html",
+  "chapterIndex": 1,
+  "chapterNumber": 2,
+  "bookDir": "/books/the-brothers-karamazov",
+  "coverImg": "/books/covers/c293593603ce7cc75096e44a97c6b25e.jpg",
+  "content": "Book II. An Unfortunate Gathering",
+  "wordCount": 5,
+  "readingTime": 1
+}

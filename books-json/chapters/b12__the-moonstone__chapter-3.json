@@ -1,0 +1,17 @@
+{
+  "id": "b12__the-moonstone__chapter-3",
+  "bookId": "b12__the-moonstone",
+  "level": "b12",
+  "slug": "the-moonstone",
+  "title": "The Moonstone",
+  "author": "Wilkie Collins",
+  "chapterTitle": "Chapter 3",
+  "chapterFile": "chapter-3.html",
+  "chapterIndex": 2,
+  "chapterNumber": 3,
+  "bookDir": "/books/the-moonstone",
+  "coverImg": "/books/covers/60367b011c7b46d1e88094ec23f9a899.jpg",
+  "content": "The Events related by Gabriel Betteredge, house-steward in the service of Julia, Lady Verinder.",
+  "wordCount": 14,
+  "readingTime": 1
+}

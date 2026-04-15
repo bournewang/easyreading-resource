@@ -1,0 +1,17 @@
+{
+  "id": "b11__the-adventures-of-tom-sawyer__chapter-VI",
+  "bookId": "b11__the-adventures-of-tom-sawyer",
+  "level": "b11",
+  "slug": "the-adventures-of-tom-sawyer",
+  "title": "The Adventures of Tom Sawyer",
+  "author": "Mark Twain",
+  "chapterTitle": "Chapter VI",
+  "chapterFile": "chapter-VI.html",
+  "chapterIndex": 25,
+  "chapterNumber": 26,
+  "bookDir": "/books/the-adventures-of-tom-sawyer",
+  "coverImg": "/books/covers/95c14b3633dc5505307606b35dfa8996.jpg",
+  "content": "CHAPTER VI",
+  "wordCount": 2,
+  "readingTime": 1
+}

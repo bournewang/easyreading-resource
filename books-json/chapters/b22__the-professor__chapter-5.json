@@ -1,0 +1,17 @@
+{
+  "id": "b22__the-professor__chapter-5",
+  "bookId": "b22__the-professor",
+  "level": "b22",
+  "slug": "the-professor",
+  "title": "The Professor",
+  "author": "Charlotte Brontë",
+  "chapterTitle": "Chapter 5",
+  "chapterFile": "chapter-5.html",
+  "chapterIndex": 4,
+  "chapterNumber": 5,
+  "bookDir": "/books/the-professor",
+  "coverImg": "/books/covers/98347984d80444be342c88d8fce2a8ba.jpg",
+  "content": "I asked the old Negro, \"What is that bird that sings so well?\" He answered: \"That is the Rachel-Jane.\" \"Hasn't it another name, lark, or thrush, or the like?\" \"No. Jus' Rachel-Jane.\"",
+  "wordCount": 32,
+  "readingTime": 1
+}

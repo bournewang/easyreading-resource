@@ -1,0 +1,17 @@
+{
+  "id": "b22__the-professor__chapter-10",
+  "bookId": "b22__the-professor",
+  "level": "b22",
+  "slug": "the-professor",
+  "title": "The Professor",
+  "author": "Charlotte Brontë",
+  "chapterTitle": "Chapter 10",
+  "chapterFile": "chapter-10.html",
+  "chapterIndex": 9,
+  "chapterNumber": 10,
+  "bookDir": "/books/the-professor",
+  "coverImg": "/books/covers/98347984d80444be342c88d8fce2a8ba.jpg",
+  "content": "This poem is intended as a description of a sort of Blashfield mural painting on the sky. To be sung to the tune of Yankee Doodle, yet in a slower, more orotund fashion. It is presumably an exercise for an entertainment on the evening of Washington's Birthday.",
+  "wordCount": 47,
+  "readingTime": 1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a2__the-velveteen-rabbit__chapter-1",
+  "bookId": "a2__the-velveteen-rabbit",
+  "level": "a2",
+  "slug": "the-velveteen-rabbit",
+  "title": "The Velveteen Rabbit",
+  "author": "Margery Williams",
+  "chapterTitle": "Chapter 1",
+  "chapterFile": "chapter-1.html",
+  "chapterIndex": 0,
+  "chapterNumber": 1,
+  "bookDir": "/books/the-velveteen-rabbit",
+  "coverImg": "/books/covers/3674ab7b7f8fca546fcc203463a43f6d.jpg",
+  "content": "KINCAID'S BATTERY\n\nBY\n\nGEORGE W. CABLE\n\n1908\n\nILLUSTRATED BY",
+  "wordCount": 9,
+  "readingTime": 1
+}

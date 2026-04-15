@@ -1,0 +1,17 @@
+{
+  "id": "b22__the-professor__chapter-9",
+  "bookId": "b22__the-professor",
+  "level": "b22",
+  "slug": "the-professor",
+  "title": "The Professor",
+  "author": "Charlotte Brontë",
+  "chapterTitle": "Chapter 9",
+  "chapterFile": "chapter-9.html",
+  "chapterIndex": 8,
+  "chapterNumber": 9,
+  "bookDir": "/books/the-professor",
+  "coverImg": "/books/covers/98347984d80444be342c88d8fce2a8ba.jpg",
+  "content": "To be intoned, all but the two italicized lines, which are to be spoken in a snappy, matter-of-fact way.",
+  "wordCount": 19,
+  "readingTime": 1
+}

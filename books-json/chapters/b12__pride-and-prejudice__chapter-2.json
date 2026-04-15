@@ -1,0 +1,17 @@
+{
+  "id": "b12__pride-and-prejudice__chapter-2",
+  "bookId": "b12__pride-and-prejudice",
+  "level": "b12",
+  "slug": "pride-and-prejudice",
+  "title": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "chapterTitle": "Chapter 2",
+  "chapterFile": "chapter-2.html",
+  "chapterIndex": 1,
+  "chapterNumber": 2,
+  "bookDir": "/books/pride-and-prejudice",
+  "coverImg": "/books/covers/25495eb492d42b016cbdc5f1b33bc860.jpg",
+  "content": "",
+  "wordCount": 0,
+  "readingTime": 1
+}

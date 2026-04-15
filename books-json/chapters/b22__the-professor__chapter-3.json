@@ -1,0 +1,17 @@
+{
+  "id": "b22__the-professor__chapter-3",
+  "bookId": "b22__the-professor",
+  "level": "b22",
+  "slug": "the-professor",
+  "title": "The Professor",
+  "author": "Charlotte Brontë",
+  "chapterTitle": "Chapter 3",
+  "chapterFile": "chapter-3.html",
+  "chapterIndex": 2,
+  "chapterNumber": 3,
+  "bookDir": "/books/the-professor",
+  "coverImg": "/books/covers/98347984d80444be342c88d8fce2a8ba.jpg",
+  "content": "First Section ~~ Poems intended to be read aloud, or chanted.",
+  "wordCount": 11,
+  "readingTime": 1
+}

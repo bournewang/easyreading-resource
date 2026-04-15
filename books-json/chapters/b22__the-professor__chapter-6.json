@@ -1,0 +1,17 @@
+{
+  "id": "b22__the-professor__chapter-6",
+  "bookId": "b22__the-professor",
+  "level": "b22",
+  "slug": "the-professor",
+  "title": "The Professor",
+  "author": "Charlotte Brontë",
+  "chapterTitle": "Chapter 6",
+  "chapterFile": "chapter-6.html",
+  "chapterIndex": 5,
+  "chapterNumber": 6,
+  "bookDir": "/books/the-professor",
+  "coverImg": "/books/covers/98347984d80444be342c88d8fce2a8ba.jpg",
+  "content": "In Which, contrary to Artistic Custom, the moral of the piece is placed before the reader.\n\n(From the first Khandaka of the Mahavagga: \"There Buddha thus addressed his disciples: 'Everything, O mendicants, is burning. With what fire is it burning? I declare unto you it is burning with the fire of passion, with the fire of anger, with the fire of ignorance. It is burning with the anxieties of birth, decay and death, grief, lamentation, suffering and despair.... A disciple,... becoming weary of all that, divests himself of passion. By absence of passion, he is made free.'\")",
+  "wordCount": 97,
+  "readingTime": 1
+}

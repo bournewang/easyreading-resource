@@ -1,0 +1,17 @@
+{
+  "id": "c1__daniel-deronda__chapter-1",
+  "bookId": "c1__daniel-deronda",
+  "level": "c1",
+  "slug": "daniel-deronda",
+  "title": "Daniel Deronda",
+  "author": "George Eliot",
+  "chapterTitle": "Chapter 1",
+  "chapterFile": "chapter-1.html",
+  "chapterIndex": 0,
+  "chapterNumber": 1,
+  "bookDir": "/books/daniel-deronda",
+  "coverImg": "/books/covers/d86291a9fa2d413972e46eacd048b7fd.jpg",
+  "content": "BOOK I.—THE SPOILED CHILD.",
+  "wordCount": 4,
+  "readingTime": 1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b22__the-professor__chapter-8",
+  "bookId": "b22__the-professor",
+  "level": "b22",
+  "slug": "the-professor",
+  "title": "The Professor",
+  "author": "Charlotte Brontë",
+  "chapterTitle": "Chapter 8",
+  "chapterFile": "chapter-8.html",
+  "chapterIndex": 7,
+  "chapterNumber": 8,
+  "bookDir": "/books/the-professor",
+  "coverImg": "/books/covers/98347984d80444be342c88d8fce2a8ba.jpg",
+  "content": "A chant for a children's pantomime dance, suggested by a picture painted by George Mather Richards.",
+  "wordCount": 16,
+  "readingTime": 1
+}

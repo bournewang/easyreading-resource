@@ -1,0 +1,17 @@
+{
+  "id": "b12__the-moonstone__chapter-2",
+  "bookId": "b12__the-moonstone",
+  "level": "b12",
+  "slug": "the-moonstone",
+  "title": "The Moonstone",
+  "author": "Wilkie Collins",
+  "chapterTitle": "Chapter 2",
+  "chapterFile": "chapter-2.html",
+  "chapterIndex": 1,
+  "chapterNumber": 2,
+  "bookDir": "/books/the-moonstone",
+  "coverImg": "/books/covers/60367b011c7b46d1e88094ec23f9a899.jpg",
+  "content": "FIRST PERIOD",
+  "wordCount": 2,
+  "readingTime": 1
+}

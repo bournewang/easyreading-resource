@@ -1,0 +1,17 @@
+{
+  "id": "b11__the-adventures-of-tom-sawyer__chapter-IV",
+  "bookId": "b11__the-adventures-of-tom-sawyer",
+  "level": "b11",
+  "slug": "the-adventures-of-tom-sawyer",
+  "title": "The Adventures of Tom Sawyer",
+  "author": "Mark Twain",
+  "chapterTitle": "Chapter IV",
+  "chapterFile": "chapter-IV.html",
+  "chapterIndex": 16,
+  "chapterNumber": 17,
+  "bookDir": "/books/the-adventures-of-tom-sawyer",
+  "coverImg": "/books/covers/95c14b3633dc5505307606b35dfa8996.jpg",
+  "content": "CHAPTER IV",
+  "wordCount": 2,
+  "readingTime": 1
+}

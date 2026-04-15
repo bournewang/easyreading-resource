@@ -1,0 +1,17 @@
+{
+  "id": "b21__david-copperfield__chapter-2",
+  "bookId": "b21__david-copperfield",
+  "level": "b21",
+  "slug": "david-copperfield",
+  "title": "David Copperfield",
+  "author": "Charles Dickens",
+  "chapterTitle": "Chapter 2",
+  "chapterFile": "chapter-2.html",
+  "chapterIndex": 1,
+  "chapterNumber": 2,
+  "bookDir": "/books/david-copperfield",
+  "coverImg": "/books/covers/fb35acb4bb8e07c2924ef827add96bd2.jpg",
+  "content": "THE PERSONAL HISTORY AND EXPERIENCE OF DAVID COPPERFIELD THE YOUNGER",
+  "wordCount": 10,
+  "readingTime": 1
+}

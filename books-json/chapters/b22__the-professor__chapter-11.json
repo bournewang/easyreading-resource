@@ -1,0 +1,17 @@
+{
+  "id": "b22__the-professor__chapter-11",
+  "bookId": "b22__the-professor",
+  "level": "b22",
+  "slug": "the-professor",
+  "title": "The Professor",
+  "author": "Charlotte Brontë",
+  "chapterTitle": "Chapter 11",
+  "chapterFile": "chapter-11.html",
+  "chapterIndex": 10,
+  "chapterNumber": 11,
+  "bookDir": "/books/the-professor",
+  "coverImg": "/books/covers/98347984d80444be342c88d8fce2a8ba.jpg",
+  "content": "To be given in the manner of the Indian Oration and the Indian War-Cry.",
+  "wordCount": 14,
+  "readingTime": 1
+}

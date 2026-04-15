@@ -1,0 +1,17 @@
+{
+  "id": "b21__the-adventures-of-tom-sawyer__chapter-VIII",
+  "bookId": "b21__the-adventures-of-tom-sawyer",
+  "level": "b21",
+  "slug": "the-adventures-of-tom-sawyer",
+  "title": "The Adventures of Tom Sawyer",
+  "author": "Mark Twain",
+  "chapterTitle": "Chapter VIII",
+  "chapterFile": "chapter-VIII.html",
+  "chapterIndex": 34,
+  "chapterNumber": 35,
+  "bookDir": "/books/the-adventures-of-tom-sawyer",
+  "coverImg": "/books/covers/95c14b3633dc5505307606b35dfa8996.jpg",
+  "content": "CHAPTER VIII",
+  "wordCount": 2,
+  "readingTime": 1
+}

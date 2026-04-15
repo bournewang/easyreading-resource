@@ -1,0 +1,17 @@
+{
+  "id": "c1__the-history-of-pendennis__chapter-1",
+  "bookId": "c1__the-history-of-pendennis",
+  "level": "c1",
+  "slug": "the-history-of-pendennis",
+  "title": "The History of Pendennis",
+  "author": "William Makepeace Thackeray",
+  "chapterTitle": "Chapter 1",
+  "chapterFile": "chapter-1.html",
+  "chapterIndex": 0,
+  "chapterNumber": 1,
+  "bookDir": "/books/the-history-of-pendennis",
+  "coverImg": "/books/covers/256e544e123a8cdc98442323227bc92f.jpg",
+  "content": "PENDENNIS",
+  "wordCount": 1,
+  "readingTime": 1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c1__shirley__chapter-3",
+  "bookId": "c1__shirley",
+  "level": "c1",
+  "slug": "shirley",
+  "title": "Shirley",
+  "author": "Charlotte Brontë",
+  "chapterTitle": "Chapter 3",
+  "chapterFile": "chapter-3.html",
+  "chapterIndex": 2,
+  "chapterNumber": 3,
+  "bookDir": "/books/shirley",
+  "coverImg": "/books/covers/70e71571f46710fa87ce4bb211f739d5.jpg",
+  "content": "Moore turned sharply to Barraclough. \"You were at Stilbro',\" said he; \"I have proof of that. You were on the moor, you wore a mask, you knocked down one of my men with your own hand—you! a preacher of the gospel!—",
+  "wordCount": 41,
+  "readingTime": 1
+}

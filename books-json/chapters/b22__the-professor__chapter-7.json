@@ -1,0 +1,17 @@
+{
+  "id": "b22__the-professor__chapter-7",
+  "bookId": "b22__the-professor",
+  "level": "b22",
+  "slug": "the-professor",
+  "title": "The Professor",
+  "author": "Charlotte Brontë",
+  "chapterTitle": "Chapter 7",
+  "chapterFile": "chapter-7.html",
+  "chapterIndex": 6,
+  "chapterNumber": 7,
+  "bookDir": "/books/the-professor",
+  "coverImg": "/books/covers/98347984d80444be342c88d8fce2a8ba.jpg",
+  "content": "A chant to which it is intended a group of children shall dance and improvise pantomime led by their dancing-teacher.",
+  "wordCount": 20,
+  "readingTime": 1
+}

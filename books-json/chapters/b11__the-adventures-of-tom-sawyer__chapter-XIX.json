@@ -1,0 +1,17 @@
+{
+  "id": "b11__the-adventures-of-tom-sawyer__chapter-XIX",
+  "bookId": "b11__the-adventures-of-tom-sawyer",
+  "level": "b11",
+  "slug": "the-adventures-of-tom-sawyer",
+  "title": "The Adventures of Tom Sawyer",
+  "author": "Mark Twain",
+  "chapterTitle": "Chapter XIX",
+  "chapterFile": "chapter-XIX.html",
+  "chapterIndex": 73,
+  "chapterNumber": 74,
+  "bookDir": "/books/the-adventures-of-tom-sawyer",
+  "coverImg": "/books/covers/95c14b3633dc5505307606b35dfa8996.jpg",
+  "content": "CHAPTER XIX",
+  "wordCount": 2,
+  "readingTime": 1
+}

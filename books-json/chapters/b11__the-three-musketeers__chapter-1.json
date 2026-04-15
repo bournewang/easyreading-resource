@@ -1,0 +1,17 @@
+{
+  "id": "b11__the-three-musketeers__chapter-1",
+  "bookId": "b11__the-three-musketeers",
+  "level": "b11",
+  "slug": "the-three-musketeers",
+  "title": "The Three Musketeers",
+  "author": "Alexandre Dumas",
+  "chapterTitle": "Chapter 1",
+  "chapterFile": "chapter-1.html",
+  "chapterIndex": 0,
+  "chapterNumber": 1,
+  "bookDir": "/books/the-three-musketeers",
+  "coverImg": "/books/covers/4efeeda8bd7e912d4f06396b2a545810.jpg",
+  "content": "The Three Musketeers",
+  "wordCount": 3,
+  "readingTime": 1
+}

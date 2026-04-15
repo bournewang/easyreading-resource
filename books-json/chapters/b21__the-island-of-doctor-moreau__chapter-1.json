@@ -1,0 +1,17 @@
+{
+  "id": "b21__the-island-of-doctor-moreau__chapter-1",
+  "bookId": "b21__the-island-of-doctor-moreau",
+  "level": "b21",
+  "slug": "the-island-of-doctor-moreau",
+  "title": "The Island of Doctor Moreau",
+  "author": "H.G. Wells",
+  "chapterTitle": "Chapter 1",
+  "chapterFile": "chapter-1.html",
+  "chapterIndex": 0,
+  "chapterNumber": 1,
+  "bookDir": "/books/the-island-of-doctor-moreau",
+  "coverImg": "/books/covers/a0f032e4610f1ceb372b71c583cc8559.jpg",
+  "content": "(The Story written by Edward Prendick.)",
+  "wordCount": 6,
+  "readingTime": 1
+}
